@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "277903409669",
+    "project_id": "ecommerce-app-cffb3",
+    "storage_bucket": "ecommerce-app-cffb3.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:277903409669:android:c5a36f77d5b29faf45526c",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "277903409669-m64pkc4ekbqlsf6t757rri7sonfhlfv3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.ecommerce_app",
+            "certificate_hash": "fdfb686be53015def2081b874ceaad71c43a1cf3"
+          }
+        },
+        {
+          "client_id": "277903409669-pah4lsrlq083v45ct19o2in6iq4keg4k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDH_pzdix4-UBKb-JZWL8NNOrju-WI7l8w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "277903409669-pah4lsrlq083v45ct19o2in6iq4keg4k.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
